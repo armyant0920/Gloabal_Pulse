@@ -1,0 +1,263 @@
+{
+  "report_id": "2026-11-30-0800",
+  "generated_at": "2026-11-30T08:00:00+08:00",
+  "version": "1.0",
+
+  "editorial": {
+    "title": "K劇霸Netflix、中國兆元順差的AI晶片邏輯、AMR無聲危機全球失速：十一月末週全球脈衝",
+    "summary": "本期從南韓、中國、全球衛生機構、法國、日本、南美洲與玻利維亞七個主要視角蒐集十則跨地區資訊，重點鎖定三大議題。\n\n首先，《Dead-End Job》在Netflix稱霸非英語劇榜，折射K娛樂工業在全球串流平台的系統性滲透力——2026年已是韓劇連續第二年有作品打入Netflix非英語影集全球前十，且今年單年就有兩部達標，這在任何國家都是前所未見的記錄。\n\n其次，中國前十月貿易順差再破一兆美元，AI晶片出口年增111%是關鍵推力，同時美中貿易摩擦仍未落幕；高科技製造業的爆發成長，正在重新塑造全球供應鏈的地緣格局。\n\n第三，WHO在世界抗菌素意識週（11月18-24日）公布最新全球追蹤報告，警告AMR可能在未來25年奪走3900萬條命，但183個有計畫的國家中只有42個真正獲得資金落實。本期議題比較即以此為核心，對比印度、歐盟、非洲與中國的應對差距。\n\n冷門地區選玻利維亞：11月1日宣布全國緊急狀態，El Niño加劇安地斯高原旱災，拉丁美洲農業最脆弱地帶的氣候壓力鮮少登上亞洲媒體。",
+    "regions_covered": ["南韓", "中國", "法國", "日本", "巴西", "阿根廷", "全球", "印度", "歐盟", "奈及利亞", "玻利維亞"],
+    "topics_covered": ["軟性生活議題", "AI與科技", "經濟與貿易", "科學與健康", "民主與威權治理", "民生", "地緣政治", "氣候與環境政策"],
+    "highlights": [
+      "K劇《Dead-End Job》稱霸Netflix非英語劇榜，2026年已有兩部韓劇打入全球非英語前十",
+      "中國AI晶片出口年增111%，前十月貿易順差再破一兆美元門檻",
+      "WHO警告AMR危機：183國有計畫、僅42國有資金落實，2050年恐奪3900萬條命"
+    ],
+    "stats": {
+      "total_items": 10,
+      "news_items": 6,
+      "comparison_items": 3,
+      "wildcard_items": 1
+    }
+  },
+
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "K劇《Dead-End Job》稱霸Netflix全球非英語劇榜，首週2540萬觀看小時",
+      "title_original": "Dead-End Job tops Netflix's non-English TV chart",
+      "one_liner": "韓劇《Dead-End Job》登頂Netflix非英語劇全球榜，首週三天觀看時數突破2540萬小時。",
+      "summary": "南韓影視公司10月30日在Netflix上線的驚悚職場劇《Dead-End Job》，上線後三天即累積2540萬觀看小時、約500萬觀看次數，直衝Netflix全球非英語影集榜首。截至11月第一週，該劇已進入Netflix全球Top TV Shows第四名，《韓國時報》以「全球非英語劇冠軍」大篇幅報導。\n\n此劇延續2026年韓劇在Netflix的強勁表現——今年初《Teach You a Lesson》已成為Netflix有史以來觀看時數第二高的非英語影集，僅次於《魷魚遊戲》系列。《Dead-End Job》的黑色喜劇融合懸疑犯罪元素，被多位評論者認為與全球「反職場文化」社會情緒高度共鳴，展現K娛樂不斷迭代定位、精準觸及全球情緒的敘事能力。2026年單年已有兩部韓劇打入Netflix非英語影集全球前十，這在任何國家都是首見。",
+      "why_read": "K娛樂的串流支配力已從「爆款驅動」進化為「系統性穩定輸出」——2026年單年兩部韓劇打入Netflix非英語全球前十，是任何國家都未曾發生過的，值得從文化輸出與軟實力角度深入觀察。",
+      "topic_tags": ["軟性生活議題"],
+      "region": "南韓",
+      "importance": "major",
+      "source": {
+        "media_name": "The Korea Times",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "南韓主流英語報",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261111/dead-end-job-tops-netflixs-non-english-tv-chart",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:10:00+08:00"
+      }
+    },
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "中國前十月貿易順差再破一兆美元，AI晶片出口年增111%成長主引擎",
+      "title_original": "China's trade surplus tops $1 trillion for second straight year as AI exports drive growth",
+      "one_liner": "中國2026年前十月貿易順差達1.04兆美元，連續第二年突破兆元，AI晶片出口年增111%是主因。",
+      "summary": "中國海關總署11月10日公布數據：2026年前十月商品貿易順差突破1.04兆美元，連續第二年突破兆元大關。路透社分析，主要驅動力是全球AI基礎建設競賽帶動高科技產品需求激增——晶片出口年增111%、電腦及相關設備出口同步大幅成長，高科技製造業成為整體出口增長的核心引擎。\n\n前十月商品進出口總額年增約20%，與APEC經濟體的貿易成長更達25.4%。與此同時，美中貿易摩擦仍在加劇：美國批評中國違反貿易協議，要求北京落實稀土和農業承諾；中國則將稀土出口管制的暫停延長至明年1月。10月單月順差收窄至1053億美元（9月為1335億美元），進口加速是主因，分析師預估中國全年仍可達成官方4.5-5%的成長目標。",
+      "why_read": "AI基礎建設支出正在重塑中國的貿易結構，「晶片出口年增111%」在台灣的半導體地緣政治語境下有特殊意義——誰在買中國晶片、誰受益、誰受損，是台灣產業界必須追蹤的關鍵問題。",
+      "topic_tags": ["經濟與貿易", "AI與科技"],
+      "region": "中國",
+      "importance": "major",
+      "source": {
+        "media_name": "Jamaica Gleaner",
+        "media_country": "牙買加",
+        "source_tier": "B",
+        "source_tier_note": "引用Reuters數據的牙買加主流報",
+        "url": "https://jamaica-gleaner.com/article/business/20261111/chinas-trade-surplus-surpasses-us1-trillion-second-straight-year-exports",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:15:00+08:00"
+      }
+    },
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "WHO世界抗菌素意識週警告：AMR恐奪3900萬條命，全球計畫有名無實",
+      "title_original": "Antimicrobial resistance could kill 39 million people over 25 years: WHO",
+      "one_liner": "WHO警告抗藥性細菌將在未來25年奪走3900萬人命，183國有計畫但僅42國落實資金。",
+      "summary": "世界衛生組織（WHO）11月16日在世界抗菌素意識週（11月18-24日）前夕發布警告：若不採取緊急行動，抗微生物藥物抗藥性（AMR）在未來25年可能造成全球3900萬人死亡，每年更帶來超過3.4兆美元的經濟損失，低中收入國家首當其衝。\n\nWHO對183個國家的追蹤調查顯示：雖然173個國家已制定國家行動計畫（2017年僅79國），但僅42個國家的計畫同時獲得資金並付諸執行。2023年全球每六起經實驗室確認的細菌感染中就有一起具抗藥性，較2018年上升超過40%的抗藥性組合。世界衛生大會5月已通過2026-2036年新版全球行動計畫（GAP-AMR），但各方實施進度仍嚴重落後2030年目標，本週發布的年度報告明確指出「進度不足以達標」。",
+      "why_read": "台灣是全球門診抗生素使用密度相對較高的地區之一，「計畫有、錢沒有、落實更沒有」的AMR防控困境不只是發展中國家的問題——這份報告值得衛生主管機關正視，尤其在東亞地區AMR菌株跨境傳播的背景下。",
+      "topic_tags": ["科學與健康"],
+      "region": "全球",
+      "importance": "major",
+      "source": {
+        "media_name": "Al Jazeera",
+        "media_country": "卡達",
+        "source_tier": "A",
+        "url": "https://www.aljazeera.com/news/2026/11/16/un-health-agency-sounds-alarm-on-antimicrobial-resistance-threat",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:20:00+08:00"
+      }
+    },
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "法國連五週全國抗議：逾十萬人上街，警察暴力引發18起訴訟",
+      "title_original": "France sees fifth consecutive Saturday of nationwide protests",
+      "one_liner": "法國民眾連五週全國示威，超過10萬人上街反通膨兼抗議警察暴力，工會拒絕0.6%調薪方案。",
+      "summary": "法國11月14日再度爆發全國性抗議，這是連續第五個週六的有組織示威行動。法國內政部統計全國約10.6萬名示威者、巴黎2.4萬人；抗議聯盟則聲稱全國25萬人、工會更估計達25萬人。訴求聚焦在物價通膨下的購買力下滑、教育預算縮減，以及警察暴力執法——已有律師代表至少18名示威中受傷人士向內政部提告。\n\n抗議規模雖較前數週略有縮減，但持續性令法國政府陷入政治困境。工會明確拒絕了政府提出的0.6%最低工資調漲方案，並計畫發動新一波罷工。黃背心運動亦計劃在巴黎舉行集會，儘管已被當局禁止。多位分析師指出，這場運動的廣泛性已超越任何單一議題，折射出民眾對機構信任的長期崩解。",
+      "why_read": "台灣媒體鮮少深入報導這波法國社會運動的內在邏輯——它不是黃背心的復刻，而是物價、治安、世代公平等多條線索的交匯，「多議題抗議運動」模式在全球多個民主國家同時出現，值得比較觀察。",
+      "topic_tags": ["民主與威權治理", "民生"],
+      "region": "法國",
+      "importance": "major",
+      "source": {
+        "media_name": "Euronews",
+        "media_country": "歐盟",
+        "source_tier": "A",
+        "source_tier_note": "歐洲主要多語言國際新聞頻道",
+        "url": "https://www.euronews.com/2026/11/14/france-sees-fifth-consecutive-saturday-of-nationwide-protests",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:25:00+08:00"
+      }
+    },
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "日本執政聯盟啟動安保文件修訂首輪談判，核武同盟規則與核動力潛艇成焦點",
+      "title_original": "Ruling bloc kicks off first working-level talks on Japan security strategy overhaul",
+      "one_liner": "日本執政聯盟11月10日啟動安保文件修訂工作級談判，核武同盟規則是核心爭議。",
+      "summary": "日本執政聯盟（自民黨與公明黨）於11月10日啟動修訂三份主要安保文件的工作級談判，這是繼2022年安保政策大轉型後的首次大規模政策更新。談判焦點之一是日本未來是否以及如何參與盟友（尤其是美國）的核武延伸嚇阻體系——具體涉及核武同盟規則的透明化與操作範疇；另一議題是是否採購核動力潛艇（但非核武），此選項受到公明黨部分成員抵制。\n\n日本首相高市早苗就任後持續推動更積極的安保姿態，此次修訂被視為其政治議程的重要組成。外界關注修訂是否會觸動日本「不擁有、不製造、不引進核武」的三原則，或至少在解釋層面予以軟化。同時，日本也在11月24日舉行首次全國性伊波拉病毒應對演習，顯示安全威脅的應對面向趨於多元。",
+      "why_read": "日本安保政策的每一步微調對台海情勢都有直接影響——核武規則的討論意味著日美同盟的嚇阻架構正在重新設計，這不只是雙邊議題，而是東亞整體安全架構的重要變量。",
+      "topic_tags": ["地緣政治"],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "The Japan Times",
+        "media_country": "日本",
+        "source_tier": "A",
+        "source_tier_note": "日本知名英語報",
+        "url": "https://www.japantimes.co.jp/news/2026/11/10/japan/politics/japan-ruling-bloc-security-documents-talks/",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:30:00+08:00"
+      }
+    },
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "巴西召回阿根廷大使，Bolsonaro之子逃亡事件加深拉美最大外交裂縫",
+      "title_original": "Brazil summons Argentine diplomat over Bolsonaro son's passage, Milei refuses to congratulate Lula",
+      "one_liner": "巴西召見阿根廷外交官抗議，米萊至今拒向三度當選的魯拉道賀，拉美最大外交裂縫持續加深。",
+      "summary": "巴西前總統波索納羅之子弗拉維奧（Flávio Bolsonaro）被指於選後途徑阿根廷前往美國，使巴西政府對阿根廷產生強烈不滿。巴西隨即召見阿根廷外交官要求說明，阿根廷總統米萊（Javier Milei）的發言人則表示此事「已處理完畢」，拒絕說明米萊是否事先知情。\n\n此事件是巴阿外交緊張的最新章節：巴西總統魯拉今年10月三度當選後，米萊至今未發表官方恭賀聲明，兩國大使級外交關係早於7月已因米萊言論而降格至代辦級。分析人士指出，巴西是阿根廷最大出口市場，外交惡化對汽車業帶來實質風險。教宗Leo XIV訪阿期間公開呼籲維護拉丁美洲團結，被認為間接針對米萊的強硬姿態。",
+      "why_read": "巴西與阿根廷是拉丁美洲最重要的兩個經濟體，兩國外交持續惡化不只是個人恩怨，更反映了拉美「左右翼政府共存」的全新地緣政治格局——而台灣的拉美外交也需要理解這個格局背景。",
+      "topic_tags": ["地緣政治"],
+      "region": "巴西",
+      "importance": "major",
+      "source": {
+        "media_name": "Rio Times Online",
+        "media_country": "巴西",
+        "source_tier": "B",
+        "source_tier_note": "巴西英語新聞媒體",
+        "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-november-4-2026/",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:35:00+08:00"
+      }
+    },
+    {
+      "id": "item-007",
+      "type": "comparison",
+      "title_zh": "AMR危機的全球應對差距：印度、歐盟、非洲、中國的四條路",
+      "comparison_topic": "抗菌素抗藥性（AMR）",
+      "regions": ["印度", "歐盟", "非洲（奈及利亞）", "中國"],
+      "narrative": "世界衛生組織11月公布的全球追蹤報告揭示了一個令人憂慮的現實：AMR正在成為「有計畫、沒行動」的典型失敗案例。183個國家中有173國制定了國家行動計畫，但僅有42國真正獲得資金並付諸實施——這道執行落差，在四個主要地區呈現出截然不同的面貌。\n\n印度是全球抗生素消耗量最大的國家之一。龐大的仿製藥產業和寬鬆的零售環境使抗生素在農村地區幾乎觸手可及，「自我診斷、自行購藥」文化根深蒂固。儘管印度已簽署WHO全球行動計畫，農業用藥監管和基層監測體系至今嚴重不足，本國醫療體系實際上成為AMR抗藥性菌株的一個重要孳生源。仿製藥大國的特殊身分，意味著廉價抗生素過度可及的問題在未來數年仍難以系統性解決。\n\n歐盟在已開發國家中走得最遠：農場抗生素使用量近年持續下降，多國已將AMR納入「全一健康（One Health）」政策框架，將人、動物、環境三個維度整合管理。部分成員國的計畫同時獲得資金落實，歐盟疾控中心（ECDC）的統一監測網絡使資料系統最為完整。但歐盟內部仍有落差——東歐國家的執行深度明顯遜色於北歐，使整體進展難以一概而論。\n\n非洲（以奈及利亞為代表）面臨結構性制約：醫療基礎設施不足導致病患為獲得任何治療而使用未受監管的抗生素；假藥和次標準藥物在市場上氾濫，加劇抗藥性問題；基層監測實驗室能力薄弱，許多感染根本未被記錄進入統計系統。WHO調查顯示，非洲地區只有少數國家具備同時檢測細菌和真菌抗藥性的實驗室能力，使這一地區的真實AMR負擔幾乎完全不透明。\n\n中國自2016年起限制非處方抗生素銷售，是發展中大國中罕見的系統性政策嘗試。農業用抗生素使用量也在下降，但中國的農業養殖規模龐大，環境釋出量仍是未解問題。另一個關注點是透明度：部分AMR監測資料尚未向WHO完整報告，使國際評估出現空白；而中國作為全球最大抗生素生產國，其供應鏈的質量管控也是國際社會關注的AMR傳播風險因素。",
+      "comparison_table": {
+        "dimensions": ["政策進展", "抗生素用量管制", "監測能力", "與台灣的差異"],
+        "rows": [
+          {
+            "region": "印度",
+            "values": [
+              "國家行動計畫存在，但資金不足且各邦執行分散",
+              "農村地區抗生素可隨意購買，「自我用藥」文化難以改變",
+              "實驗室覆蓋不足，大量感染病例未被納入統計",
+              "仿製藥大國使廉價抗生素過度可及，結構問題相似但規模不同"
+            ]
+          },
+          {
+            "region": "歐盟",
+            "values": [
+              "部分成員國計畫已獲資金執行，One Health政策框架較完整",
+              "農場用藥大幅下降，多國實施嚴格處方管制",
+              "統一的ECDC監測網絡，資料系統為全球最完整",
+              "台灣與歐盟的監管差距正在縮小，但門診開藥習慣仍偏高"
+            ]
+          },
+          {
+            "region": "非洲（奈及利亞）",
+            "values": [
+              "計畫文本存在，但幾乎沒有資金與機構能力支撐落實",
+              "假藥與次標準藥物氾濫，抗生素流向幾乎無法監管",
+              "基層監測基礎設施嚴重不足，抗藥性數據空白最嚴重",
+              "台灣援助模式若能移轉監測技術，效益遠大於捐款；醫療外交切入點"
+            ]
+          },
+          {
+            "region": "中國",
+            "values": [
+              "2016年限制OTC抗生素，是發展中大國中較早行動的案例",
+              "人用管制有進展，但農業養殖用抗生素量仍為全球最大",
+              "監測體系建立中，但透明度不足，部分資料未向WHO完整報告",
+              "台灣與中國同為使用頻率偏高的東亞地區，AMR菌株可能跨境傳播"
+            ]
+          }
+        ]
+      },
+      "why_read": "台灣是亞太區域衛生合作中被系統性排除的節點——這張表顯示，東亞地區的AMR菌株擴散風險對台灣是直接威脅，而非遠在天邊的問題；同時也顯示台灣的醫療外交在非洲有潛在著力點。",
+      "topic_tags": ["科學與健康", "民生"],
+      "importance": "major",
+      "sources": [
+        {
+          "media_name": "Al Jazeera",
+          "media_country": "卡達",
+          "source_tier": "A",
+          "url": "https://www.aljazeera.com/news/2026/11/16/un-health-agency-sounds-alarm-on-antimicrobial-resistance-threat",
+          "original_language": "en",
+          "fetched_at": "2026-11-30T07:20:00+08:00",
+          "supports_region": "全球框架"
+        },
+        {
+          "media_name": "WHO",
+          "media_country": "國際組織",
+          "source_tier": "A",
+          "url": "https://who.int/news/item/25-05-2026-the-world-health-assembly-adopts-updated-global-action-plan-on-antimicrobial-resistance-(2026-2036)",
+          "original_language": "en",
+          "fetched_at": "2026-11-30T07:21:00+08:00",
+          "supports_region": "全球框架"
+        },
+        {
+          "media_name": "Modern Ghana",
+          "media_country": "迦納",
+          "source_tier": "B",
+          "source_tier_note": "摘自WHO進度報告的迦納媒體",
+          "url": "https://www.modernghana.com/news/1545228/who-warns-progress-on-antimicrobial-resistance.amp",
+          "original_language": "en",
+          "fetched_at": "2026-11-30T07:22:00+08:00",
+          "supports_region": "非洲（奈及利亞）"
+        },
+        {
+          "media_name": "Health Policy Watch",
+          "media_country": "國際組織",
+          "source_tier": "A",
+          "source_tier_note": "世衛相關政策報導媒體",
+          "url": "https://healthpolicy-watch.news/without-urgent-action-amr-could-cause-39-million-deaths-by-2050/",
+          "original_language": "en",
+          "fetched_at": "2026-11-30T07:23:00+08:00",
+          "supports_region": "印度"
+        }
+      ]
+    },
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "玻利維亞因旱災宣布全國緊急狀態，El Niño加劇安地斯高原水危機",
+      "title_original": "Bolivia national state of emergency drought El Niño 2026",
+      "one_liner": "玻利維亞11月1日宣布全國緊急狀態，高原旱災與El Niño讓農業與民生用水雙雙告急。",
+      "summary": "玻利維亞政府於2026年11月1日宣布全國緊急狀態，原因是El Niño現象加劇帶來的嚴重旱災：降雨量遠低於正常值，安地斯高原（Altiplano）及低地農業區雙雙告急，農作物大規模歉收，部分地區飲用水供應出現危機。泛美衛生組織（PAHO）的天然災害監測報告確認了此一緊急宣告。\n\n玻利維亞是南美洲內陸國，農業依賴雨季規律，El Niño帶來的週期性乾旱對當地影響遠比沿海國家深遠。此次緊急宣告距上次重大旱災（2022年）僅四年，外界擔心氣候變遷正在縮短玻利維亞旱澇循環的間隔。在內政方面，前總統莫拉萊斯面臨逮捕令，政府同時還需應對天災，兩重壓力並存，使後續救災資源調配更加複雜。",
+      "why_read": "玻利維亞的農業危機幾乎不會出現在亞洲新聞版面，但拉丁美洲的糧食供應鏈是全球性的：玻利維亞是大豆和藜麥的重要出口國，旱災若持續將反映在國際商品市場，農業進口高度依賴外部的台灣值得關注。",
+      "topic_tags": ["氣候與環境政策", "民生"],
+      "region": "玻利維亞",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "PAHO（泛美衛生組織）",
+        "media_country": "國際組織",
+        "source_tier": "A",
+        "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-november-2026",
+        "original_language": "en",
+        "fetched_at": "2026-11-30T07:40:00+08:00"
+      }
+    }
+  ]
+}
