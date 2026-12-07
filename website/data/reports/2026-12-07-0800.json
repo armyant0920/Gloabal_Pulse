@@ -1,0 +1,273 @@
+{
+  "report_id": "2026-12-07-0800",
+  "generated_at": "2026-12-07T08:00:00+08:00",
+  "version": "1.0",
+
+  "editorial": {
+    "title": "巴布亞62死、伊波拉破三省、全球串流格局重組：十二月第一週全球脈衝",
+    "summary": "本期跨越六大地區，聚焦三個層次的全球張力。首先是東南亞的政治裂縫：印尼巴布亞地區獨立紀念日引爆暴力，62人死亡、11,000人流離失所，肇因是學生宿舍攻擊後謠言四起，呈現印尼中央政府與巴布亞原住民族長期未解的結構性矛盾。在全球健康戰線，剛果民主共和國的伊波拉疫情已向三省蔓延，WHO進入國際協調狀態，但本次Bundibugyo病毒株至今無核准疫苗可用，令人憂心。本期比較單元聚焦「全球串流娛樂格局重組」：中國整治AI量產微短劇、韓劇以K-content征服Netflix 85國榜、美國HBO砸重金重啟哈利波特IP、歐盟以AI法管制深度偽造，四地各有算計，折射出全球娛樂市場正在AI、監管、IP資本三重力量下快速分歧。冷門地區選柬埔寨：高棉婚禮剛獲UNESCO列入無形文化遺產，東南亞文化主體性正逐步走上世界舞台，但華語圈能見度仍極低。本期共十則，含六則重大新聞（三則非政治類）、一篇跨地區比較及一則柬埔寨冷門報導。",
+    "regions_covered": ["美國", "歐盟", "剛果民主共和國", "中國", "日本", "印尼", "韓國", "柬埔寨"],
+    "topics_covered": ["軟性生活議題", "AI 與科技", "科學與健康", "經濟與貿易", "民主與威權治理", "文化與社會議題"],
+    "highlights": [
+      "印尼巴布亞62死：謠言引爆的東南亞治理危機，底層是數十年積怨",
+      "全球串流格局重組：中國清場微短劇、韓劇稱霸85國、美歐各謀算計",
+      "剛果伊波拉擴及三省：無疫苗病毒株、WHO進入國際協調"
+    ],
+    "stats": {
+      "total_items": 10,
+      "news_items": 6,
+      "comparison_items": 3,
+      "wildcard_items": 1
+    }
+  },
+
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "《哈利波特》HBO版聖誕首播倒數：每集造價2500萬美元，全球粉絲反應分裂",
+      "title_original": "Harry Potter HBO series sets Christmas premiere as fans divided over first clips",
+      "one_liner": "HBO版哈利波特定檔12月25日全球上線，每集造價2500萬美元，預告片引發兩極反應。",
+      "summary": "HBO將於2026年12月25日在全球推出《哈利波特》系列電視劇第一季，改編自《神秘的魔法石》，共八集，每集造價據報達2500萬美元。劇組已提前續訂第二季並開始拍攝。宣傳期間，釋出的霍格華茲宴會廳試播片段引發大量負面評論，部分粉絲批評「沒有魔法感」「像AI生成的廉價仿冒品」；另一部分觀眾則對故事新詮釋抱持期待。J.K.羅琳對預告片的反應也有別於多數粉絲，外界觀察更多聚焦其在性別議題上的立場。Netflix同期的全球排行由《三位一體》暫居榜首，哈利波特能否在聖誕節後改寫格局仍待觀察。全球好萊塢IP復刻的勝負將在未來數週的收視數據中浮現。",
+      "why_read": "從八部電影到HBO劇集，全球最大IP如何重新布局，折射出好萊塢在串流時代的IP復刻策略，以及全球粉絲對「再詮釋」的接受底線正在哪裡。",
+      "topic_tags": ["軟性生活議題"],
+      "region": "美國",
+      "importance": "major",
+      "source": {
+        "media_name": "The Wrap",
+        "media_country": "美國",
+        "source_tier": "B",
+        "source_tier_note": "美國娛樂新聞媒體",
+        "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-banquet-scene-first-look-trolled-david-ellison/",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "歐盟 AI 法《深度偽造禁令》12月2日生效：非合意性愛影像與AI兒少性剝削內容首度入法",
+      "title_original": "EU AI Act deepfake prohibition enters force on December 2, targeting non-consensual sexual AI imagery",
+      "one_liner": "歐盟AI法首批禁令上路，全球第一個將AI生成性剝削內容明確入法，但各國執法機構仍未齊備。",
+      "summary": "歐盟人工智慧法（AI Act）自2026年12月2日起，新增禁止製作或散布非合意性愛深度偽造影像及AI生成兒童性剝削影像的條款，是全球第一個將AI生成性剝削內容明確入法的超國家立法。該禁令源自今年7月公布的《數位綜合法》（Digital Omnibus）修正，於7月27日正式生效。執法責任落在EU各成員國的市場監管機構及歐盟AI辦公室，但至今年6月，仍只有八個成員國指定了相關主管機關，執法能力落差明顯。另一方面，要求AI生成內容必須加水印標示的條款早在八月已先行適用。批評者指出，「深度偽造禁令」的實際範圍比標題狹窄，僅限於性愛類別，不涵蓋其他類型的AI欺騙性內容。",
+      "why_read": "台灣的AI基本法討論尚在早期，歐盟這個案例是「最先進管制框架的現實測試」——看執法能力能否跟上立法速度，對台灣制定路線有直接參考價值。",
+      "topic_tags": ["AI 與科技"],
+      "region": "歐盟",
+      "importance": "major",
+      "source": {
+        "media_name": "Brussels Times",
+        "media_country": "比利時",
+        "source_tier": "B",
+        "source_tier_note": "比利時英語媒體，專注歐盟事務報導",
+        "url": "https://www.brusselstimes.com/2433296/eu-bans-non-consensual-ai-generated-nudes-amid-gender-violence-pushback",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "剛果第17次伊波拉疫情蔓延三省：Bundibugyo病毒無核准疫苗，WHO進入國際協調狀態",
+      "title_original": "DRC's 17th Ebola outbreak spreads to three provinces with no approved vaccine for Bundibugyo strain",
+      "one_liner": "剛果伊波拉疫情向北基伍、南基伍蔓延，WHO協調機制已啟動，但Bundibugyo株無疫苗可用。",
+      "summary": "剛果民主共和國於2026年5月15日向WHO通報第17次伊波拉疫情，本次病原體為Bundibugyo病毒（非2025年薩賽省疫情的Zaire株），疫情中心在東北部的伊圖里省，已蔓延至北基伍、南基伍省，部分病例更出現在鄰國烏干達。WHO在5月17日宣布啟動國際協調機制，截至5月下旬累計125例確診、17人死亡。與Zaire株不同，Bundibugyo目前無任何核准疫苗或治療藥物，僅有三種疫苗在研發中。WHO強調不建議對剛果和烏干達實施旅行或貿易限制。6月更新指出疫情有好轉跡象，但在檢測、監控和疫苗開發方面仍面臨重大挑戰。近期WHO確認12月到來前疫情仍持續活躍。",
+      "why_read": "每次非洲爆發伊波拉，台灣媒體往往等到疫情擴大才報。這次Bundibugyo株無疫苗的特殊性，與2025年已有疫苗的Zaire株形成鮮明對比，值得提前了解。",
+      "topic_tags": ["科學與健康"],
+      "region": "剛果民主共和國",
+      "importance": "major",
+      "source": {
+        "media_name": "CIDRAP",
+        "media_country": "美國",
+        "source_tier": "A",
+        "source_tier_note": "明尼蘇達大學傳染病研究與政策中心，專業公衛資訊來源",
+        "url": "https://www.cidrap.umn.edu/ebola/new-ebola-outbreak-hits-democratic-republic-congo",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "比亞迪11月電動車出口破17萬輛創年度新高，歐盟混動新關稅上路威脅減速",
+      "title_original": "BYD sets 2026 export record at 172,834 vehicles in November as EU hybrid tariffs take effect",
+      "one_liner": "BYD連續四個月刷新純電月銷記錄，但歐盟混動新關稅可能使出口規模大幅縮水。",
+      "summary": "比亞迪2026年11月共售出新能源汽車500,170輛，接近但略低於2024年11月歷史高峰（506,804輛）。其中純電動轎車創下月度新高322,520輛，年增35.78%，連續四個月刷新紀錄。出口方面，11月出口172,834輛，年增31%，創2026年單月最高。同期中國對外出口管制趨緊，12月29日起部分先進機器人及相關技術需申請出口許可。然而前景出現陰影：Bloomberg Intelligence分析，本週正式生效的歐盟混動車關稅，可能導致BYD插混車型出口規模下滑50%至60%。中國汽車品牌正在全球加速攻城略地，但地緣政治與貿易壁壘正從四面八方收緊。",
+      "why_read": "BYD的出口擴張是中國製造業升級的縮影，歐盟新關稅的直接影響將在未來幾個月數據中浮現——是值得持續追蹤的全球貿易力學指標。",
+      "topic_tags": ["經濟與貿易"],
+      "region": "中國",
+      "importance": "major",
+      "source": {
+        "media_name": "Electrive",
+        "media_country": "德國",
+        "source_tier": "B",
+        "source_tier_note": "德國電動車產業專業媒體",
+        "url": "https://electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "日圓跌破160，市場以93%機率押注日本央行12月升息至1.5%",
+      "title_original": "BOJ governor signals December rate hike as yen weakens past 160, markets price 93% probability",
+      "one_liner": "日本央行總裁暗示12月可能升息，市場定價93%機率升至1.5%，日圓貶值觸發財務省口頭警告。",
+      "summary": "日本央行（BOJ）定於12月17至18日召開貨幣政策委員會，市場普遍預期將升息至1.5%。根據隔夜指數交換（OIS）定價，投資人評估本次升息機率高達93%。總裁植田和男於11月30日的發言被多位分析師解讀為「實質上的預告」，稱央行將在包括12月會議在內的適當時機作出決策。背景是日圓兌美元再度跌破160，財務省已發出口頭干預警告。野村綜合研究所估計，若升息至1.5%，2027年初有進一步升至1.75%的空間。工會總連合（Rengo）計劃在2027年春季協商要求6%薪資上漲，企業資本支出亦呈溫和成長，支撐升息論據。",
+      "why_read": "日本長達三十年的通縮思維正式退場，升息節奏如何收尾是2027年全球資本市場最關鍵的日本風險——持有日元資產的台灣投資人尤其應追蹤。",
+      "topic_tags": ["經濟與貿易"],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "Khaleej Times",
+        "media_country": "阿聯酋",
+        "source_tier": "B",
+        "source_tier_note": "阿聯中東英語媒體，財經報導具地區影響力",
+        "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "印尼巴布亞獨立紀念日騷亂：62死、11,000人流離失所，學生宿舍攻擊謠言引爆暴力",
+      "title_original": "Riots over Papua independence kill 62 in Indonesia as student dormitory attack rumors spark violence",
+      "one_liner": "巴布亞獨立運動週年觸發騷亂，謠言擴散是導火線，底層是中央與地方數十年積怨。",
+      "summary": "印尼巴布亞地區於12月1日獨立週年前後爆發大規模騷亂，截至12月4日警方統計至少62人死亡（其中39人在萬美納），69人受傷，約11,000人被迫疏散。事件起因是蘇拉威西島的巴布亞學生宿舍遭到攻擊縱火後，謠傳有學生被殺，消息在社群媒體迅速擴散，引發多地抗議升級為暴力衝突，死亡者多為被困火場或遭毆打。印尼政府加派1,900名警察進入巴布亞各省鎮壓，人權組織呼籲克制並要求展開獨立調查。Al Jazeera等媒體指出，巴布亞原住民族長期指控中央政府的資源掠奪與移民政策，是此類週期性暴力的深層結構原因。",
+      "why_read": "巴布亞問題是東南亞最長期被忽視的原住民族權利議題之一，外界報導通常在暴力發生後才短暫出現——這次62人的死亡規模遠超近幾年歷次衝突。",
+      "topic_tags": ["民主與威權治理"],
+      "region": "印尼",
+      "importance": "major",
+      "source": {
+        "media_name": "Al Jazeera",
+        "media_country": "卡達",
+        "source_tier": "A",
+        "source_tier_note": "國際公認獨立媒體",
+        "url": "https://aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    },
+
+    {
+      "id": "item-007",
+      "type": "comparison",
+      "title_zh": "微短劇全球大戰：中國清場、韓劇稱霸、美歐各謀算計",
+      "comparison_topic": "串流娛樂平台格局重組",
+      "regions": ["中國", "韓國", "美國", "歐盟"],
+      "narrative": "2026年十二月，全球娛樂市場同時在四個地區上演截然不同的平台戰役，折射出AI、監管與IP資本如何分頭重塑內容業。\n\n中國的戰場在微短劇。全國廣播電視總局12月1日宣布八項治理措施，要求平台清除「低俗雷同」內容、整治演算法成癮機制，全年已下架逾47.5萬部微短劇（其中19.5萬部因內容有害、28萬部因重複雷同被下架）。背後的核心張力是：2026年前八個月，中國新發行的43萬部微短劇中，逾90%由AI生成。監管者一面整治，產業一面加速，兩股力量正在博弈。\n\n韓國的算計更像全球布局。Netflix數據顯示，《教你一個道理》（Teach You a Lesson）首月觀看次數達4820萬次，全球85個國家進入前十；2026年上半年已有12部K-drama登上Netflix全球非英語冠軍。韓國內容不再只是「亞洲市場補丁」，而是Netflix規避好萊塢IP風險、拿下全球訂戶的核心武器。\n\n美國則在押注IP復刻。HBO為《哈利波特》系列電視劇砸下每集2500萬美元的製作費，12月25日全球上線，預示好萊塢在串流原創疲乏後，轉向確定性更高的老IP策略。同期，HBO Max與Paramount+合併談判的消息持續發酵，市場聚合態勢加速。\n\n歐盟的動作最具監管色彩。12月2日生效的AI Act深度偽造禁令，直接影響平台對AI生成影片的管理義務，讓中國式「AI量產微短劇模式」在歐盟幾乎無法複製。\n\n對台灣而言，這四股力量形成「四面圍攻」：中國微短劇透過各種管道滲透行動用戶、韓劇持續搶佔訂閱注意力、美國IP大作吸走高單價廣告、歐盟標準可能成為台灣法規的前導參考框架。",
+      "comparison_table": {
+        "dimensions": ["政策/監管立場", "市場主要動態", "AI 內容策略", "與台灣的關聯"],
+        "rows": [
+          {
+            "region": "中國",
+            "values": [
+              "強力整治：12月1日宣布八項治理措施，要求清除低俗微短劇，全年已下架47.5萬部",
+              "微短劇市場爆炸性成長但遭遇監管收緊，2026年前八月新發行43萬部",
+              "90%以上微短劇由AI生成，監管要求AI內容需明確標示，並禁止未授權使用人臉",
+              "台灣用戶透過非正式管道接觸中國微短劇，幾乎無本地監管應對機制"
+            ]
+          },
+          {
+            "region": "韓國",
+            "values": [
+              "未見新監管動作，以市場導向為主，政府文化部積極支持K-content全球輸出",
+              "K-drama 2026年表現強勁，《教你一個道理》全球85國進前十，年內12部登上Netflix非英語冠軍",
+              "AI工具已用於後製與字幕，但內容創作核心仍以真人演員為主，刻意維持高製作質感",
+              "台灣是韓劇最大亞洲粉絲市場之一，Netflix韓劇收視量在台灣長期高居前三"
+            ]
+          },
+          {
+            "region": "美國",
+            "values": [
+              "監管側重AI勞工保護（加州SB 947禁止純AI決策解僱）和平台整合審查，非直接內容管制",
+              "HBO砸重金復刻哈利波特IP（每集2500萬美元），HBO Max與Paramount+合併談判持續",
+              "大型IP生產使用AI輔助，但創作者工會已談定保護條款，限制AI替代人類主要創作角色",
+              "台灣用戶主要透過Netflix、Disney+、HBO Max接觸美國內容，合并後訂閱費預計上漲"
+            ]
+          },
+          {
+            "region": "歐盟",
+            "values": [
+              "AI Act深度偽造禁令12月2日起適用，平台需承擔AI生成性剝削內容的管理義務，8個成員國已設執法機構",
+              "歐洲串流平台在本地原創投資上受壓，大型平台轉向聚合與直播模式",
+              "要求AI生成內容標示水印的義務已於8月先行生效，深度偽造禁令是第二波",
+              "台灣監管機構若跟進歐盟標準，將對本地平台的AI生成內容帶來合規壓力"
+            ]
+          }
+        ]
+      },
+      "why_read": "四個地區代表四種不同的「AI時代內容治理哲學」，對比才能看出台灣夾在哪些力量之間，以及本地平台和監管者下一步可能的走向。",
+      "topic_tags": ["軟性生活議題", "AI 與科技"],
+      "importance": "major",
+      "sources": [
+        {
+          "media_name": "South China Morning Post",
+          "media_country": "香港",
+          "source_tier": "A",
+          "url": "https://www.scmp.com/economy/china-economy/article/3376556/china-tells-platforms-rein-vulgar-and-repetitive-microdramas-algorithmic-addiction",
+          "original_language": "en",
+          "fetched_at": "2026-12-07T08:00:00+08:00",
+          "supports_region": "中國"
+        },
+        {
+          "media_name": "Korea Times",
+          "media_country": "韓國",
+          "source_tier": "B",
+          "source_tier_note": "韓國主流英語媒體",
+          "url": "https://www.koreatimes.co.kr/entertainment/20260722/teach-you-a-lesson-agent-kim-reactivated-lead-k-dramas-on-netflix-in-1st-half",
+          "original_language": "en",
+          "fetched_at": "2026-12-07T08:00:00+08:00",
+          "supports_region": "韓國"
+        },
+        {
+          "media_name": "The Wrap",
+          "media_country": "美國",
+          "source_tier": "B",
+          "source_tier_note": "美國娛樂新聞媒體",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-banquet-scene-first-look-trolled-david-ellison/",
+          "original_language": "en",
+          "fetched_at": "2026-12-07T08:00:00+08:00",
+          "supports_region": "美國"
+        },
+        {
+          "media_name": "Brussels Times",
+          "media_country": "比利時",
+          "source_tier": "B",
+          "source_tier_note": "比利時英語媒體，專注歐盟事務",
+          "url": "https://www.brusselstimes.com/2433296/eu-bans-non-consensual-ai-generated-nudes-amid-gender-violence-pushback",
+          "original_language": "en",
+          "fetched_at": "2026-12-07T08:00:00+08:00",
+          "supports_region": "歐盟"
+        }
+      ]
+    },
+
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "柬埔寨高棉婚禮獲UNESCO列入無形文化遺產，成為柬埔寨第八個全球認可的文化瑰寶",
+      "title_original": "Traditional Khmer Wedding inscribed on UNESCO's Intangible Cultural Heritage list",
+      "one_liner": "2026年12月2日，高棉傳統婚禮儀式獲UNESCO列入無形文化遺產，延續千年的儀式獲得全球認可。",
+      "summary": "聯合國教科文組織（UNESCO）第21屆無形文化遺產委員會於2026年11月30日至12月5日在中國廈門召開，12月2日決議將柬埔寨「傳統高棉婚禮」（Traditional Khmer Wedding）列入人類非物質文化遺產代表作名錄，成為柬埔寨第八個獲得認可的無形文化遺產。高棉婚禮由占星師擇吉日、歷經多日儀式、以口耳相傳方式代代相傳，包含多重宗教儀式與象徵符號。柬埔寨首相洪瑪奈發表聲明稱，此項認可「豐富了世界文化遺產」，歐盟駐柬使館和多國使館也公開祝賀。同次會議中，緬甸的撣那卡木（Thanakha）傳統美容塗料也獲UNESCO列名，東南亞文化整體能見度持續提升。",
+      "why_read": "東南亞的文化認同正逐步獲得世界性認可，但這類消息在台灣的報導能見度幾乎為零——柬埔寨的文化深度遠不只是「吳哥窟」。",
+      "topic_tags": ["文化與社會議題"],
+      "region": "柬埔寨",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "Cambodianess",
+        "media_country": "柬埔寨",
+        "source_tier": "B",
+        "source_tier_note": "柬埔寨本地英語媒體",
+        "url": "https://cambodianess.com/article/traditional-khmer-wedding-inscribed-by-unesco",
+        "original_language": "en",
+        "fetched_at": "2026-12-07T08:00:00+08:00"
+      }
+    }
+  ]
+}
